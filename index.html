@@ -22,14 +22,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="shortcut icon" type="image/png" href="./images/favicon.png" />
 
-  <!-- Put your site title here -->
-  <title>
-    Saumil Kulshreshtha | Aspiring Software Developer based in Gurugram, India.
-  </title>
+  <title>Saumil Kulshreshtha | AI/ML Engineer &amp; Python Backend Developer</title>
 
-  <meta name="description" content="Add small description of yourslef.">
-  <!-- Add some coding keywords below, Ex: (React, CSS etc) -->
-  <meta name="keywords" content="Put your name, skills and some coding keywords" />
+  <meta name="description" content="Saumil Kulshreshtha is an AI/ML engineer and Python backend developer building computer vision, applied ML, automation, and production systems.">
+  <meta name="keywords" content="Saumil Kulshreshtha, Python, AI, machine learning, computer vision, OpenCV, YOLO, FastAPI" />
   <link rel="stylesheet" href="index.css" />
 </head>
 
@@ -42,7 +38,7 @@
       <nav class="nav" role="navigation">
         <ul class="nav__items">
           <li class="nav__item"><a href="#work" class="nav__link">Work</a></li>
-          <li class="nav__item"><a href="#clients" class="nav__link">Clients</a></li>
+          <li class="nav__item"><a href="#experience" class="nav__link">Experience</a></li>
           <li class="nav__item">
             <a href="#about" class="nav__link">About</a>
           </li>
@@ -59,7 +55,7 @@
           <span>Saumil Kulshreshtha</span>
         </h1>
         <!-- Put a small paragraph about yourself -->
-        <p>Aspiring Software Developer based in Gurugram, India.</p>
+        <p>AI/ML Engineer &amp; Python Backend Developer based in Gurugram, India.</p>
         <a href="#contact" class="btn btn--pink">Get in touch</a>
       </div>
     </div>
@@ -74,105 +70,138 @@
         <h2>My Work</h2>
         <div class="work__boxes">
 
-          <!-- Each div with the work__box class is a project. -->
-
-          <div class="work__box">
+          <div class="work__box work__box--inventory">
             <div class="work__text">
-              <h3>Metro Route Predictor</h3>
+              <h3>Inventory &amp; Enterprise Operations Platform</h3>
               <p>
-                A interactive and user-friendly route finder that navigates through Metro Map using algorithm A* 
+                Built internal enterprise workflows for product inventory, purchase orders, sales, and challans. Automation reduced manual processing time by 40%, while backend query and schema improvements reduced database latency and redundant API calls by 90%.
               </p>
               <ul class="work__list">
-                <li>Java</li>
-                <li>JavaFX</li>
-                <li>Graphs</li>
-              </ul>
-
-              <div class="work__links">
-                <a href="https://github.com/TeslaC00/Metro-Route-Predictor" target="_blank" class="link__text">
-                  Visit Site <span>&rarr;</span>
-                </a>
-                <a href="https://github.com/TeslaC00/Metro-Route-Predictor" title="View Source Code" target="_blank">
-                  <img src="./images/github.svg" class="work__code" alt="GitHub">
-                </a>
-              </div>
-            </div>
-            <div class="work__image-box">
-              <img src="./images/project-1.png" class="work__image" alt="Project 1" />
-            </div>
-          </div>
-
-          <div class="work__box">
-            <div class="work__text">
-              <h3>ATM Simulation</h3>
-              <p>
-              A CUI based ATM Simulation with all working features such as authentication, withdrawal and deposit of money. Admin can do all CRUD operations.
-              </p>
-              <ul class="work__list">
-                <li>Java</li>
-                <li>MySQL</li>
-              </ul>
-
-              <div class="work__links">
-                <a href="https://github.com/DivineSaumil/ATM" class="link__text">
-                  Visit Site <span>&rarr;</span>
-                </a>
-                <a href="https://github.com/DivineSaumil/ATM">
-                  <img src="./images/github.svg" class="work__code" title="View Source Code" alt="GitHub">
-                </a>
-              </div>
-            </div>
-            <div class="work__image-box">
-              <img src="./images/project-2.png" class="work__image" alt="Project 1" />
-            </div>
-          </div>
-
-          <div class="work__box">
-            <div class="work__text">
-              <h3>Game- RenPy Engine</h3>
-              <p>
-                Made a game using Python based Ren'Py game engine.
-                It has branching storyline and a basic background
-                and sprite and text field for gameplay. The frontend
-                was modified from the one provided by Ren'Py.
-              </p>
-              <ul class="work__list">
-                <li>Ren'Py</li>
                 <li>Python</li>
-                <li>Photoshop</li>
+                <li>Flask</li>
+                <li>Django</li>
+                <li>FastAPI</li>
+                <li>PostgreSQL</li>
+                <li>AWS</li>
               </ul>
-
-              <div class="work__links">
-                <a href="https://www.linkedin.com/in/saumil-kulshreshtha/details/projects/" class="link__text">
-                  Visit Site <span>&rarr;</span>
-                </a>
-                <a href="https://www.linkedin.com/in/saumil-kulshreshtha/details/projects/">
-                  <img src="./images/linkedin.svg" class="work__code" title="View Source Code" alt="Linkedin">
-                </a>
-              </div>
             </div>
-            <div class="work__image-box">
-              <img src="./images/renpy.jpeg" class="work__image" alt="Project 3" />
+            <div class="work__image-box inventory__gallery">
+              <figure>
+                <img src="./images/inventory/login.png" class="work__image" alt="Inventory platform login screen" />
+                <figcaption>Application login</figcaption>
+              </figure>
+              <figure>
+                <img src="./images/inventory/products.png" class="work__image" alt="Product data table with inventory and tax fields" />
+                <figcaption>Product data</figcaption>
+              </figure>
+              <figure>
+                <img src="./images/inventory/produced-goods.png" class="work__image" alt="Produced goods inventory table" />
+                <figcaption>Produced goods</figcaption>
+              </figure>
+              <figure>
+                <img src="./images/inventory/sales.png" class="work__image" alt="New sales entry form" />
+                <figcaption>Sales entry</figcaption>
+              </figure>
+              <figure>
+                <img src="./images/inventory/challans.png" class="work__image" alt="Challan records table" />
+                <figcaption>Challan records</figcaption>
+              </figure>
+              <figure>
+                <img src="./images/inventory/challan-details.png" class="work__image" alt="Material details for a selected challan" />
+                <figcaption>Challan details</figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <div class="work__box">
+            <div class="work__text">
+              <h3>Autonomous Surveillance &amp; Target Tracking Robot</h3>
+              <p>
+                Led a team building an autonomous target acquisition and tracking system. Processed live thermal, infrared, and camera streams, then calculated motor azimuth and elevation from detections. Awarded 1st Prize at the NorthCap Hackathon 2026.
+              </p>
+              <ul class="work__list">
+                <li>Python</li>
+                <li>OpenCV</li>
+                <li>YOLO</li>
+                <li>Raspberry Pi</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="work__box">
+            <div class="work__text">
+              <h3>Mudda Civic Engagement Platform</h3>
+              <p>
+                Contributed voice-typing and civic data analysis modules, including semantic clustering across 2.2M+ public grievances and priority-based analysis. Built background workers for automated ticket routing. Awarded 3rd Prize at Technovation Hackathon 2026.
+              </p>
+              <ul class="work__list">
+                <li>Python</li>
+                <li>Django</li>
+                <li>Spring Boot</li>
+                <li>Flutter</li>
+                <li>Semantic clustering</li>
+                <li>AWS</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="work__box">
+            <div class="work__text">
+              <h3>Co-Habitat Society &amp; RWA Management Platform</h3>
+              <p>
+                Built asynchronous backend microservices with granular role-based access control. Designed a PostgreSQL transaction ledger using advisory locks to protect concurrent financial transactions, and developed an ML model to forecast maintenance costs.
+              </p>
+              <ul class="work__list">
+                <li>Python</li>
+                <li>FastAPI</li>
+                <li>SQLAlchemy</li>
+                <li>PostgreSQL</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="work__box">
+            <div class="work__text">
+              <h3>Metro Travel Path Optimization</h3>
+              <p>
+                Co-authored "Digital Transformation in the Service Sector: Optimizing Metro Travel Paths Using Graph-Based Algorithms." The work developed an ensemble machine-learning architecture combined with A* pathfinding. Published by CRC Press (Taylor &amp; Francis Group) in November 2025.
+              </p>
+              <ul class="work__list">
+                <li>Machine learning</li>
+                <li>Ensemble methods</li>
+                <li>A* search</li>
+                <li>Research</li>
+              </ul>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ***** Clients ***** -->
-
-    <section class="client" id="clients">
+    <section class="experience" id="experience">
       <div class="row">
-        <h2>Clients</h2>
-        <div class="client__logos">
-          <!-- Add logos of the clients or companies you'have worked with. -->
-          <img src="./images/Muskan_Engineers_Logo.png" class="client__logo" alt="Muskan Engineers" />
-          <!--img src="./images/goldengrid.png" class="client__logo" alt="Company 3" />
-          <img src="./images/bullseye.png" class="client__logo" alt="Company 1" />
-          <img src="./images/mighty-furnitures.png" class="client__logo" alt="Company 1" />
-          <img src="./images/fastlane.png" class="client__logo" alt="Company 3" />
-          <img src="./images/chippy.png" class="client__logo" alt="Company 1" /-->
-        </div>
+        <h2>Experience</h2>
+        <article class="experience__item">
+          <h3>Software Engineer - Muskan Engineers</h3>
+          <p class="experience__meta">Gurugram, India | Jul 2025-Present</p>
+          <p>
+            Build and maintain Python automation tools, backend services, and enterprise modules for inventory dispatch, purchase orders, and sales tracking. Integrated an internal conversational assistant and semantic clustering for supplier and dispatch records. Query and schema improvements reduced database latency and redundant API calls by 90%; automation reduced manual processing time by 40%. Maintained production services with 99.8% uptime.
+          </p>
+          <ul class="work__list">
+            <li>Python</li>
+            <li>Flask</li>
+            <li>Django</li>
+            <li>FastAPI</li>
+            <li>PostgreSQL</li>
+            <li>AWS</li>
+          </ul>
+        </article>
+        <article class="experience__item">
+          <h3>Freelance Software Developer - Optus Societies</h3>
+          <p>
+            Developed a community and RWA management app with a FastAPI backend and Flutter frontend. Built a maintenance-cost forecasting model and asynchronous services with role-based access control.
+          </p>
+        </article>
       </div>
     </section>
 
@@ -183,29 +212,17 @@
         <h2>About Me</h2>
         <div class="about__content">
           <div class="about__text">
-            <!-- Replace the below paragraph with info about yourself -->
             <p>
-              Hello there! I'm Saumil Kulshreshtha, a computer science student with
-             a strong passion for AI and Machine Learning. Currently pursuing my 
-             B.Tech in CSE (AI-ML specialization) at NorthCap University, I'm on a 
-             quest to expand my horizons and gain real-world experience through internships.
-             In school, I co-developed an innovative game using Python and the Ren'Py game engine
-              and during my first year of B.Tech, I created a Java-based Cafe Management System
-             and ATM simulation from scratch.
-            I thrive in team environments, where I take the lead in task design and allocation to 
-            ensure consistent progress.
-            My linguistic abilities extend to English, Hindi, and I'm even learning 
-            Japanese. When I'm not coding, I indulge in my passion for theoretical 
-            science and enjoy expanding my knowledge through reading. Let's connect 
-            and explore exciting opportunities together!
+              I'm an AI/ML engineer and Python backend developer with a B.Tech in Computer Science and Engineering (AI/ML) from The NorthCap University (CGPA 8.7/10). I work across data preparation, model development, computer vision, APIs, and production systems, with experience in Python, scikit-learn, TensorFlow, OpenCV, YOLO, FastAPI, Django, PostgreSQL, Docker, and AWS.
             </p>
-            <!-- Provide a link to your resume -->
-            <a href="Saumil_Resume.pdf" class="btn">My Resume</a>
+            <p>
+              I also completed a Global Engineering semester exchange at Shibaura Institute of Technology in Tokyo, Japan (Sep 2024-Feb 2025).
+            </p>
+            <a href="Saumil_Resume.pdf" class="btn">View Resume</a>
           </div>
 
           <div class="about__photo-container">
-            <!-- Add a nice photo of yourself -->
-            <img class="about__photo" src="./images/Saumil.jpeg" alt="" />
+            <img class="about__photo" src="./images/Saumil.jpeg" alt="Saumil Kulshreshtha" />
           </div>
         </div>
       </div>
@@ -218,14 +235,8 @@
     <div class="row">
       <h2>Get in Touch</h2>
       <div class="contact__info">
-        <p>
-          I'm always excited to hear from readers, potential clients, collaborators, or
-           just friendly folks interested in saying hello. Whether you have a question,
-            a proposal, or simply want to share something, I'm all ears!
-            Here's how you can reach out:
-        </p>
-        <!-- Replace the email with yours -->
-        <a href="mailto:saumilkul@gmail.com" class="btn">Mail Me!</a>
+        <p>For opportunities, collaborations, or a conversation about applied AI and backend engineering, get in touch.</p>
+        <a href="mailto:saumilkul@gmail.com" class="btn">saumilkul@gmail.com</a>
       </div>
     </div>
   </section>
@@ -234,30 +245,22 @@
 
   <footer role="contentinfo" class="footer">
     <div class="row">
-      <!-- Update the links to point to your accounts -->
       <ul class="footer__social-links">
         <li class="footer__social-link-item">
-          <a href="https://github.com/DivineSaumil" title="Link to Github Profile">
+          <a href="https://github.com/DivSaumil" title="GitHub profile">
             <img src="./images/github.svg" class="footer__social-image" alt="Github">
           </a>
         </li>
         <li class="footer__social-link-item">
-          <a href="https://www.linkedin.com/in/saumil-kulshreshtha/">
-            <img src="./images/linkedin.svg" title="Link to Linkedin Profile" class="footer__social-image" alt="Linkedin">
+          <a href="https://www.linkedin.com/in/saumil-kulshreshtha/" title="LinkedIn profile">
+            <img src="./images/linkedin.svg" class="footer__social-image" alt="LinkedIn">
           </a>
         </li>
       </ul>
 
-      <!-- If you give me some credit by keeping the below paragraph, will be huge for me 😊 Thanks. -->
       <p>
-        &copy; 2020 - Template designed & developed by <a href="https://nisar.dev" class="link">Nisar</a>.
+        &copy; 2026 Saumil Kulshreshtha
       </p>
-      <div class="footer__github-buttons">
-        <iframe
-          src="https://ghbtns.com/github-btn.html?user=nisarhassan12&repo=portfolio-template&type=watch&count=true"
-          frameborder="0" scrolling="0" width="170" height="20" title="Watch Portfolio Template on GitHub">
-        </iframe>
-      </div>
     </div>
   </footer>
 

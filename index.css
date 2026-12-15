@@ -445,20 +445,29 @@ body:not(.user-is-tabbing) a:focus {
     align-items: center;
 }
 
+.work__box--inventory {
+    align-items: flex-start;
+}
+
 @media(max-width: 900px) {
     .work__box {
         align-items: initial;
         flex-direction: column-reverse;
     }
+
+    .work__box--inventory {
+        align-items: stretch;
+        flex-direction: column;
+    }
 }
 
 .work__box:not(:last-child) {
-    margin-bottom: 25rem;
+    margin-bottom: 8rem;
 }
 
 @media(max-width: 500px) {
     .work__box:not(:last-child) {
-        margin-bottom: 20rem;
+        margin-bottom: 6rem;
     }
 }
 
@@ -468,13 +477,30 @@ body:not(.user-is-tabbing) a:focus {
 }
 
 .work__text {
-    flex: 0 0 30%;
+    flex: 1;
 }
 
 .work__list {
-    /* list-style-type: square; */
-    list-style-position: inside;
+    display: flex;
+    flex-wrap: wrap;
+    gap: .8rem;
+    list-style: none;
     margin-bottom: var(--gutter-normal);
+}
+
+.work__list li {
+    border: var(--border-light);
+    padding: .2rem .9rem;
+}
+
+.experience__item:not(:last-child) {
+    margin-bottom: var(--gutter-medium);
+    padding-bottom: var(--gutter-normal);
+    border-bottom: var(--border-light);
+}
+
+.experience__meta {
+    margin-top: -1.5rem;
 }
 
 .work__code {
@@ -492,6 +518,30 @@ body:not(.user-is-tabbing) a:focus {
     margin-bottom: var(--gutter-normal);
 }
 
+.inventory__gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--gutter-small);
+}
+
+.inventory__gallery figure {
+    min-width: 0;
+    margin: 0;
+}
+
+.inventory__gallery .work__image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: var(--border-light);
+    border-radius: .4rem;
+}
+
+.inventory__gallery figcaption {
+    margin-top: .4rem;
+    font-size: 1.6rem;
+}
+
 @media(min-width: 901px) {
     .work__image-box {
         flex: 1;
@@ -502,6 +552,12 @@ body:not(.user-is-tabbing) a:focus {
 @media(max-width: 900px) {
     .work__code {
         height: 4rem;
+    }
+}
+
+@media(max-width: 500px) {
+    .inventory__gallery {
+        grid-template-columns: 1fr;
     }
 }
 
